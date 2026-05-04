@@ -1,6 +1,6 @@
 # SDLC in a Box
 
-A suite of seven Claude skills covering the full software development lifecycle — from blank canvas to shipped release. Each skill owns one phase. Together they form a connected chain where the output of each phase feeds the next.
+A suite of seven agent skills covering the full software development lifecycle — from blank canvas to shipped release. Each skill owns one phase. Together they form a connected chain where the output of each phase feeds the next.
 
 ---
 
